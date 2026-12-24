@@ -18,7 +18,7 @@ Card data, art and prices come from [TCGdex](https://tcgdex.dev).
 - **Rearrange** cards between slots (unlock the layout first), add pages, and remove empty extra pages.
 
 ### Planning and shopping
-- **Need vs. owned.** Grey out cards you still have to get (or mark a whole set as needed and tick cards off as they arrive). The header shows owned and to-get counts.
+- **Need vs. owned.** Grey out cards you still have to get (or mark a whole set as needed and tick cards off as they arrive). Owned and to-get counts are always on screen.
 - **Prices.** The card popup shows the TCGplayer market and low price for that exact printing, with a Buy link. Cardmarket's trend price (converted to USD, marked ≈) fills in when TCGplayer has none.
 - **Binder value.** Totals for collected, still-to-get and the whole binder, plus the five most valuable cards.
 - **Shopping list.** Every needed card with its price and Buy link, sortable, with duplicates merged. Copy it as plain text.
@@ -30,13 +30,14 @@ Card data, art and prices come from [TCGdex](https://tcgdex.dev).
 
 ### Everyday use
 - **Turn pages** with the arrows, the ← → keys, or by swiping on a phone. A short slide shows each turn.
-- **Fit to screen** sizes the cards so a whole page fits the window. Handy on foldables and tablets.
+- **Fit to screen** sizes the cards so a whole page fits the window, and the controls fill the space that's left. Handy on foldables and tablets.
+- **Page map.** Every page in miniature, showing owned, needed and empty pockets. Press one to jump there.
 - **Quick menu.** Right-click a card (or press and hold on a phone) to mark it owned or needed, open its details, or remove it, with Undo.
 - **Share** a read-only copy of a binder as a link.
 - **Install as an app.** Chrome and Edge show an Install button; on iPhone or iPad use Share → Add to Home Screen. Once installed it opens full-screen and loads offline, with your binders and any card art you've already viewed. Searching, prices and sync need a connection.
 
 ### Cloud sync (optional)
-The ☁ button keeps your binders in sync through a **private GitHub gist in your own account**. You need a GitHub classic token with only the `gist` scope, which is stored in that browser only. Changes upload a few seconds after you make them and download when you come back to the tab. If both sides changed, you choose which to keep, and every save stays in the gist's revision history.
+The **Cloud sync** button keeps your binders in sync through a **private GitHub gist in your own account**. You need a GitHub classic token with only the `gist` scope, which is stored in that browser only. Changes upload a few seconds after you make them and download when you come back to the tab. If both sides changed, you choose which to keep, and every save stays in the gist's revision history.
 
 Without sync, everything is stored in your browser's `localStorage` on that device.
 
