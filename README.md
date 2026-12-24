@@ -22,6 +22,7 @@ Card data, art and prices come from [TCGdex](https://tcgdex.dev).
 - **Prices.** The card popup shows the TCGplayer market and low price for that exact printing, with a Buy link. Cardmarket's trend price (converted to USD, marked ≈) fills in when TCGplayer has none.
 - **Binder value.** Totals for collected, still-to-get and the whole binder, plus the five most valuable cards.
 - **Shopping list.** Every needed card with its price and Buy link, sortable, with duplicates merged. Copy it as plain text.
+- **Checklist.** Every card in the binder as a list, a compact number sheet or a wall of pictures. Sort it by set, name, price or binder order without moving anything in the binder, show only what you need, and pick what to include (picture, rarity, binder page, price, a blank for the price you paid). Tick a card to mark it owned, and print it to take to a card show or shop.
 - **Find and filter.** Search by name, number, set, rarity or finish (press `/`), and show All, Owned or Need.
 
 ### Languages
@@ -75,7 +76,7 @@ The live site is published by GitHub Pages from `main`.
 |-----|----------|
 | `pkBinder4` | All binders and cards |
 | `pkSync1` | Cloud sync settings for this browser |
-| `pkFit1`, `pkFx1` | Per-device display preferences |
+| `pkFit1`, `pkList1`, `pkFx1` | Per-device display preferences |
 | `pkSets6`, `pkSetsL1`, `pkBulkCache6` | Cached set lists and set contents |
 
 ---
